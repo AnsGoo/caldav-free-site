@@ -21,8 +21,6 @@
 ## 安全机制
 
 - JSON API + HttpOnly / SameSite 会话。
-- CSRF token 校验所有管理 POST 请求。
-- CSP、`X-Frame-Options: DENY`、`X-Content-Type-Options: nosniff` 响应头。
 - 登录限速。
 - 响应式布局，手机浏览器可以直接管理。
 
@@ -45,4 +43,4 @@
 | `/tasks/stats` | 统计 |
 | `/tasks/list/:id` | 指定清单 |
 
-各视图的详细用法见 [任务工作台](/features/tasks)。接口列表见 [HTTP API](/dev/api)。
+各视图的详细用法见 [任务工作台](/features/tasks)。

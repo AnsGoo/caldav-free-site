@@ -27,7 +27,7 @@ features:
     linkText: 了解任务工作台
   - icon: /caldav-free-site/icons/calendar.svg
     title: 日历与日程
-    details: 完整兼容 RFC 4791 / 4918 / 6578；VEVENT、VTODO、时区、重复事件展开、增量同步令牌，Apple 日历与 DAVx5 开箱即用。
+    details: Apple 日历、Thunderbird、DAVx5 等标准客户端开箱即用；重复日程、农历节气、多时区与提醒都能正确同步。
     link: /features/calendar
     linkText: 查看日历能力
   - icon: /caldav-free-site/icons/life.svg
@@ -42,9 +42,9 @@ features:
     linkText: 了解笔记与 AI
   - icon: /caldav-free-site/icons/sync.svg
     title: 多端同步
-    details: 增量 pull/push 协议、ETag 乐观并发与 opId 幂等；Flutter 客户端覆盖 Android、iOS、macOS、Windows、鸿蒙。
-    link: /dev/sync
-    linkText: 查看同步协议
+    details: 任务、日程与提醒在手机、电脑和 NAS 之间保持一致；提供 Android、iOS、macOS、Windows、鸿蒙客户端，也能接入 Apple 日历、Thunderbird、DAVx5 等标准客户端。
+    link: /guide/clients
+    linkText: 查看客户端接入
   - icon: /caldav-free-site/icons/private.svg
     title: 自己掌控数据
     details: 单二进制、SQLite 单文件数据库、无 CGO；支持裸机、Docker 与飞牛 NAS 原生安装包，数据始终留在自己的机器上。

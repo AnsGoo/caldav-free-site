@@ -46,8 +46,9 @@ docs/
 │   └── theme/            # 主题与品牌色
 ├── public/               # Logo、favicon、功能图标
 ├── guide/                # 快速开始、配置、客户端接入
-├── features/             # 功能说明
-├── dev/                  # 架构、API、同步协议、打包、路线图
+├── features/             # 功能说明与使用指南
 ├── download.md           # 客户端下载
 └── index.md              # 首页
+
+文档面向终端用户，只讲功能特性和使用方式，不放架构设计、接口说明等开发内容。
 ```

@@ -20,7 +20,6 @@ export default defineConfig({
       { text: '指南', link: '/guide/getting-started', activeMatch: '/guide/' },
       { text: '功能', link: '/features/tasks', activeMatch: '/features/' },
       { text: '下载', link: '/download' },
-      { text: '开发', link: '/dev/architecture', activeMatch: '/dev/' },
     ],
     sidebar: [
       {
@@ -42,18 +41,6 @@ export default defineConfig({
         ],
       },
       { text: '客户端下载', link: '/download' },
-      {
-        text: '开发文档',
-        items: [
-          { text: '架构设计', link: '/dev/architecture' },
-          { text: 'HTTP API', link: '/dev/api' },
-          { text: '客户端同步协议', link: '/dev/sync' },
-          { text: '跨端客户端', link: '/dev/client' },
-          { text: '打包与发布', link: '/dev/packaging' },
-          { text: 'Docker 镜像', link: '/dev/docker' },
-          { text: '路线图', link: '/dev/roadmap' },
-        ],
-      },
     ],
     socialLinks: [
       { icon: 'github', link: 'https://github.com/AnsGoo/caldav-free-site' },
