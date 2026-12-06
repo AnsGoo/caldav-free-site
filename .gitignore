@@ -3,3 +3,8 @@ docs/.vitepress/dist/
 docs/.vitepress/cache/
 .DS_Store
 *.log
+
+# 本地签名材料（私钥绝不可入库）
+developer.key
+developer.crt
+developer.csr
