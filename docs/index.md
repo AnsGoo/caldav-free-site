@@ -22,7 +22,7 @@ hero:
 features:
   - icon: /caldav-free-site/icons/tasks.svg
     title: 任务工作台
-    details: 滴答清单风格的清单、看板、日历、四象限与时间线视图；子任务、重复、提醒、笔记、共享协作与自然语言快速添加。
+    details: 清单、看板、日历、四象限与时间线多种视图；子任务、重复、提醒、笔记、共享协作与自然语言快速添加。
     link: /features/tasks
     linkText: 了解任务工作台
   - icon: /caldav-free-site/icons/calendar.svg
