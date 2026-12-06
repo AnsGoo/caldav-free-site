@@ -4,7 +4,7 @@ layout: home
 hero:
   name: 历记
   text: 自托管的日历与任务服务器
-  tagline: Go 编写、单二进制、内置任务工作台。把日程、待办、习惯与专注收进自己的服务器，用标准 CalDAV 协议同步到所有设备。
+  tagline: 一个程序、一个网页界面，把日程、待办、习惯与专注收进自己的服务器，并同步到所有设备。
   image:
     src: /logo-horizontal.svg
     alt: 历记 Logo
@@ -47,7 +47,7 @@ features:
     linkText: 查看客户端接入
   - icon: /caldav-free-site/icons/private.svg
     title: 自己掌控数据
-    details: 单二进制、SQLite 单文件数据库、无 CGO；支持裸机、Docker 与飞牛 NAS 原生安装包，数据始终留在自己的机器上。
+    details: 一个程序搞定服务端和网页界面，支持 Docker 与飞牛 NAS 一键安装；数据只有一个文件，备份和迁移都很简单，始终留在自己的机器上。
     link: /guide/getting-started
     linkText: 开始部署
 ---

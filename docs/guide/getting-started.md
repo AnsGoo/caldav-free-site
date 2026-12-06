@@ -1,6 +1,6 @@
 # 快速开始
 
-历记是一个自托管的日历与任务服务器。服务端是一个独立的程序，网页界面已内置，所有数据都保存在你自己的机器上。有三种常见部署方式，按需选择。
+历记是一个自托管的日历与任务服务器。服务端是一个独立的程序，网页界面已内置，所有数据都保存在你自己的机器上。有两种常见部署方式，按需选择。
 
 ## 方式一：飞牛 NAS（最省事）
 
@@ -34,43 +34,6 @@ docker run -d --name caldav \
 
 ```bash
 docker compose up -d --build
-```
-
-## 方式三：二进制 / 源码编译
-
-直接运行（数据库会自动创建在 `./data`）：
-
-```bash
-go run ./cmd/caldav-free -data ./data -addr :5232
-```
-
-也可以显式指定初始管理员：
-
-```bash
-go run ./cmd/caldav-free \
-  -addr :5232 \
-  -data ./data \
-  -admin-user admin \
-  -admin-pass 'a-strong-password' \
-  -external-url 'https://dav.example.com'
-```
-
-编译静态二进制：
-
-```bash
-make build                          # 产出 bin/caldav-free
-CGO_ENABLED=0 go build -trimpath \
-  -ldflags="-s -w" -o caldav-free ./cmd/caldav-free
-```
-
-::: warning 关于前端产物
-`internal/web/dist` 是构建产物，不会提交到仓库。首次构建或修改前端后请先执行 `make web-build`，否则 `/admin` 会返回 `admin UI is not built`。
-:::
-
-前端开发模式：
-
-```bash
-cd web && npm run dev    # http://localhost:5175/admin/
 ```
 
 ## 首次登录

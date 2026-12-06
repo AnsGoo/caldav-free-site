@@ -1,6 +1,6 @@
 # 管理后台
 
-管理后台入口是 `/admin`，登录后默认进入任务工作台 `/admin/tasks`。技术栈是 Vue 3 + Vite+ + Arco Design Vue，构建产物由 Go `embed` 打进单个二进制。
+管理后台入口是 `/admin`，登录后默认进入任务工作台 `/admin/tasks`。
 
 ## 能做什么
 

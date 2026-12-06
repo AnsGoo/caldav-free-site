@@ -15,7 +15,7 @@
 | HarmonyOS NEXT | `.hap` | 未签名 |
 | 飞牛 NAS | `.fpk` | `amd64` / `arm64` 两种架构 |
 
-每个 Release 还会产出 Docker 镜像（`ghcr.io/ansgoo/caldav-free`，多架构），以及供 CalDAV 客户端使用的服务端二进制。
+每个 Release 还会产出 Docker 镜像（`ghcr.io/ansgoo/caldav-free`，支持 amd64 与 arm64）。
 
 ## 选择哪个包？
 
